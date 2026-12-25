@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c1a22">
+<title>Puja &amp; Nitya's Christmas</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23c8323c' d='M16 28C-6 14 8 0 16 9c8-9 22 5 0 19z'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Elsie+Swash+Caps:wght@400;900&family=Nunito+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+</head>
+<body class="intro">
+<canvas id="view" aria-label="A 3D Christmas gallery. Use the arrow keys to walk."></canvas>
+<div id="tags" aria-hidden="true"><span class="tag" id="tagGirl"></span><span class="tag" id="tagBoy"></span></div>
+<div class="bubble" id="bubble" role="status"></div>
+
+<div id="mood" aria-hidden="true"></div>
+<div id="cut" aria-hidden="true"></div>
+<p id="caption" aria-live="polite"></p>
+<header class="top">
+  <p class="mark" id="mark"></p>
+  <button class="chip" id="story">Play our story</button>
+  <button class="chip" id="sound" aria-pressed="true">Music on</button>
+</header>
+
+<main id="intro">
+  <h1><span id="nameA"></span> <i>&amp;</i> <span id="nameB"></span></h1>
+  <p>A Christmas gallery, made for two.</p>
+  <button id="start" disabled>Hanging the lights…</button>
+  <button id="watch" hidden>Watch our story</button>
+</main>
+
+<div id="title" aria-live="polite"><h2></h2><p></p></div>
+
+<div class="hud">
+  <button id="prompt" hidden></button>
+  <nav id="dock" aria-label="Things to do together">
+    <button data-act="wish">Wish</button><button data-act="hug">Hug</button><button data-act="kiss">Kiss</button><button data-act="dance">Dance</button>
+  </nav>
+</div>
+<p id="help"></p>
+<div id="stick" aria-hidden="true"><b></b></div>
+
+<dialog id="photo"><figure><img alt=""><figcaption></figcaption></figure><button class="close">Keep walking</button></dialog>
+<dialog id="letter"><div class="paper"></div><button class="close">Keep walking</button></dialog>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
